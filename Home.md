@@ -1,6 +1,6 @@
 # Tugurium - Tietosuojakäytäntö
 
-Tugurium serveri ja applikaatio on ilmainen ja vapaasti jaettava sovellus, jolla voidaan kerätä ja visualisoida erilaisten sensoreiden, kytkimien ja kameroiden dataa. Tuguriumin lähdekoodi on vapaasti saatavilla ja käytettävissä: [https://github.com/vuorenkoski/tugurium](https://github.com/vuorenkoski/tuguview)
+Tugurium serveri ja applikaatio on ilmainen ja vapaasti jaettava sovellus, jolla voidaan kerätä ja visualisoida erilaisten sensoreiden, kytkimien ja kameroiden dataa. Tuguriumin lähdekoodi on vapaasti saatavilla ja käytettävissä: [https://github.com/vuorenkoski/tuguview](https://github.com/vuorenkoski/tuguview)
 
 ## Mobiiliapplikaatio
 
